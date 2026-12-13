@@ -1,0 +1,22 @@
+invalid wavelength order or values Ag/nk/Yang.yml
+invalid wavelength order or values C/nk/Querry-Dixon200-10.yml
+invalid wavelength order or values Cu/nk/Brimhall.yml
+invalid wavelength order or values Cu/nk/Querry.yml
+invalid wavelength order or values Nb/nk/Weaver.yml
+invalid wavelength order or values W/nk/Weaver.yml
+invalid wavelength order or values Zr/nk/Querry.yml
+rejections [('invalid', 7), ('no tabulated nk', 96), ('partial coverage', 87)] missing ['Nb'] ties [['Be/nk/Rakic-BB.yml', 'Be/nk/Rakic-LD.yml'], ['Co/nk/Werner-DFT.yml', 'Co/nk/Werner.yml'], ['Cr/nk/Rakic-BB.yml', 'Cr/nk/Rakic-LD.yml'], ['In/nk/Mathewson-140K.yml', 'In/nk/Mathewson-298K.yml'], ['Ir/nk/Schmitt-ALD.yml', 'Ir/nk/Schmitt-MS.yml'], ['Ni/nk/Werner-DFT.yml', 'Ni/nk/Werner.yml'], ['Pb/nk/Werner-DFT.yml', 'Pb/nk/Werner.yml'], ['Pd/nk/Werner-DFT.yml', 'Pd/nk/Werner.yml'], ['Pt/nk/Werner-DFT.yml', 'Pt/nk/Werner.yml'], ['Si/nk/Franta-100K.yml', 'Si/nk/Franta-10K.yml', 'Si/nk/Franta-150K.yml', 'Si/nk/Franta-200K.yml', 'Si/nk/Franta-20C.yml', 'Si/nk/Franta-250K.yml', 'Si/nk/Franta-25C.yml', 'Si/nk/Franta-300K.yml', 'Si/nk/Franta-350K.yml', 'Si/nk/Franta-400K.yml', 'Si/nk/Franta-450K.yml', 'Si/nk/Franta-500K.yml', 'Si/nk/Franta-50K.yml'], ['Ta/nk/Werner-DFT.yml', 'Ta/nk/Werner.yml'], ['Ti/nk/Werner-DFT.yml', 'Ti/nk/Werner.yml'], ['V/nk/Werner-DFT.yml', 'V/nk/Werner.yml'], ['W/nk/Werner-DFT.yml', 'W/nk/Werner.yml']]
+widest files differing from rounded mixer ['Be/nk/Rakic-BB.yml', 'Co/nk/Werner-DFT.yml', 'Cr/nk/Rakic-BB.yml', 'In/nk/Mathewson-140K.yml', 'Ni/nk/Werner-DFT.yml', 'Pb/nk/Werner-DFT.yml', 'Pd/nk/Werner-DFT.yml', 'Pt/nk/Werner-DFT.yml', 'Si/nk/Franta-100K.yml', 'Ta/nk/Werner-DFT.yml', 'Ti/nk/Werner-DFT.yml', 'V/nk/Werner-DFT.yml', 'W/nk/Werner-DFT.yml', 'Zr/nk/Palm.yml']
+symbols without a mixer match ['Nb', 'Zr']
+widest 34 6
+mean81 misses 1 symbols ['Zr']
+max negative Te/nk/Ciesielski.yml 0.485709371744 min positive Zr/nk/Palm.yml 0.315509159287
+mean31 misses 2 symbols ['Ta', 'Zr']
+max negative Te/nk/Ciesielski.yml 0.494010065837 min positive Zr/nk/Palm.yml 0.307126909907
+single-point misses 115 of 1240
+all 145 64
+mean81 misses 5 symbols ['Ti', 'V', 'W', 'Zr']
+max negative Ge/nk/Ciesielski-20nm.yml 0.489670706903 min positive Zr/nk/Palm.yml 0.315509159287
+mean31 misses 6 symbols ['Ta', 'Ti', 'V', 'W', 'Zr']
+max negative Ge/nk/Ciesielski-20nm.yml 0.494773039448 min positive Zr/nk/Palm.yml 0.307126909907
+single-point misses 608 of 6479

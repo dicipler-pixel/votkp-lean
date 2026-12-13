@@ -59,10 +59,14 @@
   {
    "module": "VOTKP.Witnesses",
    "path": "VOTKP/Witnesses.lean"
+  },
+  {
+   "module": "VOTKP.VisibleWall",
+   "path": "VOTKP/VisibleWall.lean"
   }
  ],
- "expected_theorems": 140,
- "expected_false_controls": 15,
+ "expected_theorems": 145,
+ "expected_false_controls": 16,
  "root_imports": [
   "VOTKP.Smith",
   "VOTKP.Film",
@@ -78,7 +82,8 @@
   "VOTKP.Scaling",
   "VOTKP.Directed",
   "VOTKP.Channels",
-  "VOTKP.Witnesses"
+  "VOTKP.Witnesses",
+  "VOTKP.VisibleWall"
  ],
  "showcase": {
   "statements": "Showcase.lean",

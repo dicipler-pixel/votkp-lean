@@ -1,0 +1,25 @@
+visible-only admission Ag/nk/Yang.yml 0.980985161056 0.980779497867
+visible-only admission C/nk/Querry-Dixon200-10.yml 0.216712207266 0.210448449023
+visible-only admission Cu/nk/Querry.yml 0.709058142173 0.673244724682
+visible-only admission Nb/nk/Weaver.yml 0.50595506669 0.50263974826
+exception Ta/nk/Werner-DFT.yml 0.519257329 0.462400508
+exception Ti/nk/Palm.yml 0.41084797 0.402759485
+exception V/nk/Palm.yml 0.414878154 0.41285632
+exception W/nk/Rakic-BB.yml 0.493743898 0.492808206
+exception W/nk/Rakic-LD.yml 0.49468742 0.493424793
+visible-only admission W/nk/Weaver.yml 0.496097386446 0.494224656219
+exception W/nk/Weaver.yml 0.496097386 0.494224656
+exception Zr/nk/Palm.yml 0.315509159 0.30712691
+visible-only admission Zr/nk/Querry.yml 0.563192587334 0.562420191837
+additional files ['Ag/nk/Yang.yml', 'C/nk/Querry-Dixon200-10.yml', 'Cu/nk/Querry.yml', 'Nb/nk/Weaver.yml', 'W/nk/Weaver.yml', 'Zr/nk/Querry.yml']
+total files 215 symbols 41
+Ti 81-point range 0.41084797 0.897472345
+V 81-point range 0.414878154 0.882954428
+W 81-point range 0.493743898 0.860176381
+Zr 81-point range 0.315509159 0.563192587
+81 all 215 ['Ti/nk/Palm.yml', 'V/nk/Palm.yml', 'W/nk/Rakic-BB.yml', 'W/nk/Rakic-LD.yml', 'W/nk/Weaver.yml', 'Zr/nk/Palm.yml']
+81 widest 41 []
+81 any tied widest 66 []
+31 all 215 ['Ta/nk/Werner-DFT.yml', 'Ti/nk/Palm.yml', 'V/nk/Palm.yml', 'W/nk/Rakic-BB.yml', 'W/nk/Rakic-LD.yml', 'W/nk/Weaver.yml', 'Zr/nk/Palm.yml']
+31 widest 41 ['Ta/nk/Werner-DFT.yml']
+31 any tied widest 66 ['Ta/nk/Werner-DFT.yml']
