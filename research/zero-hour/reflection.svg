@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" role="img" aria-labelledby="title desc">
+<title id="title">Visible band reflection across source tables</title>
+<desc id="desc">Each of Zr, Ti, V and W has tables on both sides of one half. Ge and Te are shown for comparison. Diamonds denote widest spans.</desc>
+<rect width="900" height="490" fill="#fafaf6"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1b3444">
+<text x="35" y="40" font-size="26" font-weight="700" text-anchor="start">One element can fall on both sides of the line</text>
+<text x="35" y="70" font-size="16" font-weight="400" text-anchor="start">Mean reflection score over 380–780 nm   /   One mark per source table</text>
+<path d="M150.0 109 L150.0 417" stroke="#c9d4d2" stroke-width="1"/>
+<text x="150.0" y="101" font-size="14" font-weight="400" text-anchor="middle">0.3</text>
+<path d="M250.0 109 L250.0 417" stroke="#c9d4d2" stroke-width="1"/>
+<text x="250.0" y="101" font-size="14" font-weight="400" text-anchor="middle">0.4</text>
+<path d="M350.0 109 L350.0 417" stroke="#1b3444" stroke-width="2"/>
+<text x="350.0" y="101" font-size="14" font-weight="700" text-anchor="middle">0.5</text>
+<path d="M450.0 109 L450.0 417" stroke="#c9d4d2" stroke-width="1"/>
+<text x="450.0" y="101" font-size="14" font-weight="400" text-anchor="middle">0.6</text>
+<path d="M550.0 109 L550.0 417" stroke="#c9d4d2" stroke-width="1"/>
+<text x="550.0" y="101" font-size="14" font-weight="400" text-anchor="middle">0.7</text>
+<path d="M650.0 109 L650.0 417" stroke="#c9d4d2" stroke-width="1"/>
+<text x="650.0" y="101" font-size="14" font-weight="400" text-anchor="middle">0.8</text>
+<path d="M750.0 109 L750.0 417" stroke="#c9d4d2" stroke-width="1"/>
+<text x="750.0" y="101" font-size="14" font-weight="400" text-anchor="middle">0.9</text>
+<text x="36" y="146" font-size="19" font-weight="700" text-anchor="start">Zr</text>
+<path d="M165.509 140 L413.193 140" stroke="#95a9ab" stroke-width="2"/>
+<text x="861" y="145" font-size="14" font-weight="400" text-anchor="end">2 files</text>
+<circle cx="165.509" cy="140" r="5" fill="#bd4822" stroke="white"/>
+<path d="M413.193 133 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<text x="36" y="194" font-size="19" font-weight="700" text-anchor="start">Ti</text>
+<path d="M260.848 188 L747.472 188" stroke="#95a9ab" stroke-width="2"/>
+<text x="861" y="193" font-size="14" font-weight="400" text-anchor="end">6 files</text>
+<circle cx="438.759" cy="188" r="5" fill="#00786c" stroke="white"/>
+<circle cx="260.848" cy="188" r="5" fill="#bd4822" stroke="white"/>
+<circle cx="445.361" cy="175" r="5" fill="#00786c" stroke="white"/>
+<circle cx="433.397" cy="175" r="5" fill="#00786c" stroke="white"/>
+<path d="M444.957 194 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<path d="M747.472 181 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<text x="36" y="242" font-size="19" font-weight="700" text-anchor="start">V</text>
+<path d="M264.878 236 L732.954 236" stroke="#95a9ab" stroke-width="2"/>
+<text x="861" y="241" font-size="14" font-weight="400" text-anchor="end">4 files</text>
+<circle cx="392.983" cy="236" r="5" fill="#00786c" stroke="white"/>
+<circle cx="264.878" cy="236" r="5" fill="#bd4822" stroke="white"/>
+<path d="M378.888 229 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<path d="M732.954 229 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<text x="36" y="290" font-size="19" font-weight="700" text-anchor="start">W</text>
+<path d="M343.744 284 L710.176 284" stroke="#95a9ab" stroke-width="2"/>
+<text x="861" y="289" font-size="14" font-weight="400" text-anchor="end">5 files</text>
+<circle cx="343.744" cy="284" r="5" fill="#bd4822" stroke="white"/>
+<circle cx="344.687" cy="271" r="5" fill="#bd4822" stroke="white"/>
+<circle cx="346.097" cy="297" r="5" fill="#bd4822" stroke="white"/>
+<path d="M378.741 277 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<path d="M710.176 277 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<text x="36" y="351" font-size="19" font-weight="700" text-anchor="start">Ge</text>
+<path d="M148.056 345 L339.671 345" stroke="#95a9ab" stroke-width="2"/>
+<text x="861" y="350" font-size="14" font-weight="400" text-anchor="end">5 files</text>
+<circle cx="326.817" cy="345" r="5" fill="#00786c" stroke="white"/>
+<circle cx="339.671" cy="345" r="5" fill="#00786c" stroke="white"/>
+<circle cx="148.056" cy="345" r="5" fill="#00786c" stroke="white"/>
+<circle cx="326.793" cy="332" r="5" fill="#00786c" stroke="white"/>
+<path d="M325.725 351 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<text x="36" y="399" font-size="19" font-weight="700" text-anchor="start">Te</text>
+<path d="M335.709 393 L335.709 393" stroke="#95a9ab" stroke-width="2"/>
+<text x="861" y="398" font-size="14" font-weight="400" text-anchor="end">1 file</text>
+<path d="M335.709 386 l7 7 -7 7 -7 -7 Z" fill="#00786c" stroke="white"/>
+<path d="M35 315 L861 315" stroke="#c9d4d2" stroke-width="1"/>
+<circle cx="43" cy="450" r="6" fill="#bd4822"/>
+<circle cx="250" cy="450" r="6" fill="#00786c"/>
+<path d="M480 441 l9 9 -9 9 -9 -9 Z" fill="#1b3444"/>
+<text x="58" y="455" font-size="15" font-weight="400" text-anchor="start">Misses the label</text>
+<text x="265" y="455" font-size="15" font-weight="400" text-anchor="start">Matches the label</text>
+<text x="500" y="455" font-size="15" font-weight="400" text-anchor="start">Widest wavelength span (ties kept)</text>
+</g></svg>

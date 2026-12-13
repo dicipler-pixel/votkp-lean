@@ -51,7 +51,11 @@ checksums the record lists:
 7760d68710e9cc60d407eb52a5c15fc8  VOTKP_Mixer_v1_3_20261013_standalone.html
 ```
 
-The library on `main` now holds 140 theorems in 15 modules (commit `bbe5b9e`, 31 October 2026,
+The October library held 140 theorems in 15 modules (commit `bbe5b9e`, 31 October 2026,
 checked by GitHub Actions and by an independent cold-clone rebuild on SAIR's Open Math OS). The
 folder `two-trees/` (commit `f26efd2`) adds the separate paper *Two Trees in One Ball*, version 4,
 with its own core-Lean check.
+
+## Visible-band extension
+
+[Zero Hour](research/zero-hour/README.md) keeps the labels of the later vacuum-disk mixer. The new module VOTKP.VisibleWall and its false control were written for this project with AI assistance. Five named statements extend the earlier inventory to 145. The cited optical tables and numerical audits are outside the kernel proof.

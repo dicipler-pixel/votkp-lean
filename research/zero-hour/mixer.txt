@@ -1,0 +1,5 @@
+mixer mean matches 41
+limiting mean Te 0.49400877605
+limiting mean Nb 0.502640533714
+single-wavelength misses 65 {'Au': 12, 'Bi': 8, 'Cs': 10, 'Cu': 1, 'Ge': 11, 'Nb': 5, 'Os': 7, 'Te': 11}
+two real indices 2 and 1/2 give opposite amplitudes at R=1/9
