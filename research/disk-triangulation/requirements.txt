@@ -1,0 +1,4 @@
+numpy==2.3.5
+snappy==3.1.1
+snappy_manifolds==1.4
+spherogram==2.4.1

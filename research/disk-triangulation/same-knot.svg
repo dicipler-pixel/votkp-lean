@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="535" viewBox="0 0 900 535" role="img" aria-labelledby="title desc">
+<title id="title">Two subdivisions of the same knot complement</title><desc id="desc">For six one, all four starting pieces have squared radius below half. Two out of six pieces after retriangulation exceed half.</desc>
+<rect width="900" height="535" fill="#fafaf6"/><g font-family="DejaVu Sans, sans-serif" fill="#192e46" text-anchor="middle">
+<text x="450" y="40" font-size="26" font-weight="700" fill="#192e46">Knot 6₁  /  Same volume, different disk readings</text>
+<text x="450" y="69" font-size="16" font-weight="400" fill="#192e46">Volume 3.163963229 in both subdivisions   ·   Inner circle at squared radius ½</text>
+<circle cx="236" cy="258" r="156" stroke="#7c858a" stroke-width="1" fill="none"/>
+<circle cx="236" cy="258" r="110.3087" stroke="#00786c" stroke-width="1.5" fill="#ebf4ef"/>
+<circle cx="236" cy="258" r="3" stroke="#7c858a" stroke-width="1" fill="#7c858a"/>
+<circle cx="227.805" cy="208.249" r="7" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<circle cx="256.226" cy="235.116" r="7" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<circle cx="283.183" cy="275.778" r="7" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<circle cx="324.652" cy="193.508" r="7" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<text x="236" y="447" font-size="19" font-weight="700" fill="#192e46">Starting triangulation</text>
+<text x="236" y="474" font-size="16" font-weight="400" fill="#192e46">0 of 4 outside    /    maximum 0.493849</text>
+<circle cx="664" cy="258" r="156" stroke="#7c858a" stroke-width="1" fill="none"/>
+<circle cx="664" cy="258" r="110.3087" stroke="#00786c" stroke-width="1.5" fill="#ebf4ef"/>
+<circle cx="664" cy="258" r="3" stroke="#7c858a" stroke-width="1" fill="#7c858a"/>
+<circle cx="655.805" cy="208.249" r="12" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<text x="655.805" y="213.249" font-size="14" font-weight="700" fill="white">2</text>
+<circle cx="697.595" cy="169.681" r="7" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<circle cx="706.429" cy="127.329" r="12" stroke="#fff" stroke-width="1.5" fill="#bc4824"/>
+<text x="706.429" y="132.329" font-size="14" font-weight="700" fill="white">2</text>
+<circle cx="723.689" cy="331.253" r="7" stroke="#fff" stroke-width="1.5" fill="#00786c"/>
+<text x="664" y="447" font-size="19" font-weight="700" fill="#192e46">After retriangulation</text>
+<text x="664" y="474" font-size="16" font-weight="400" fill="#192e46">2 of 6 outside    /    maximum 0.775608</text>
+<text x="450" y="512" font-size="14" font-weight="400" fill="#7c858a">Each mark is one shape. A number counts pieces at the same plotted location.</text>
+</g></svg>
