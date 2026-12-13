@@ -1,5 +1,7 @@
 # A missing conjugate in the disk search
 
+See [the extended 14 and 18 check](Followup.md) for the additional seeds, missing conjugates and a written argument for the omitted rows. This file preserves the first seven seeds.
+
 Jeromie Beasley · Zero Hour · 13 December 2026
 
 For the **specific square systems** used to search the starting triangulations, there are at least **12 distinct roots for 8₁₆** and **16 for 8₁₇**. Among the regions checked for each knot, exactly one has all tetrahedra positively oriented. Its total disk score is smaller than every other listed score by more than 1. The bounds below apply only to the listed regions. We have no upper bound or proof of a global minimum.
