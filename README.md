@@ -53,6 +53,8 @@ What is not proved is listed in [`LIMITATIONS.md`](LIMITATIONS.md).
 
 [`two-trees/`](two-trees/) holds the paper *Two Trees in One Ball* (version 4, 30 October 2026, [10.5281/zenodo.23847114](https://doi.org/10.5281/zenodo.23847114)) that grew from it, with five core-Lean files (159 theorems, no Mathlib) checked by their own workflow. It is not part of the Mathlib build either.
 
+[Disk control from Zero Hour](research/disk-triangulation/README.md) compares two subdivisions of the same ideal bipyramid and checks the half-radius test on the 31 mixer knots.
+
 ## Start here: the showcase
 
 [`Showcase.lean`](Showcase.lean) is the one file a reader has to trust. It imports only Mathlib,

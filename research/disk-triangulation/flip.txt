@@ -1,0 +1,6 @@
+shared face 1/4 2/5 wall polynomial -539879/160000
+shared face 1/4 2/5 wall polynomial -539879/160000
+shared edge -39/400 1/5 wall polynomial 6031957441/25600000000
+shared edge 5/4 2/5 wall polynomial -344279/160000
+shared edge 189/689 160/689 wall polynomial -26483/36517
+Same ideal bipyramid, zero outside before, one outside after
